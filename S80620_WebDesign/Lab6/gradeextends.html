@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Grade Calculator</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header Section -->
+        <header>
+            <h1>Student Grade Calculator</h1>
+
+            <p>Enter student name and mark to check the grade.</p>
+        </header>
+
+
+        <!-- Student Grade Form -->
+        <form name="gradeForm"
+              onsubmit="return checkMark(event)">
+
+            <div class="form-group">
+
+                <label for="name">Name:</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter student name">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="mark">Mark (0-100):</label>
+
+                <input type="text"
+                       id="mark"
+                       name="mark"
+                       placeholder="Enter mark">
+
+            </div>
+
+
+            <!-- Form Buttons -->
+            <div class="buttons">
+
+                <button type="submit">
+                    Check Grade
+                </button>
+
+                <button type="button"
+                        onclick="generateRandomMark()">
+
+                    Random Mark
+
+                </button>
+
+            </div>
+
+        </form>
+
+
+        <!-- Result Section -->
+        <section class="result-area">
+
+            <p id="result"></p>
+
+            <p id="checkedTime"></p>
+
+        </section>
+
+
+        <!-- Grade Table Button -->
+        <button type="button"
+                onclick="showTable()">
+
+            Show Grade Table
+
+        </button>
+
+
+        <!-- Grade Table Container -->
+        <div id="tableContainer"></div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Student Grade Calculator</p>
+
+    </footer>
+
+
+    <!-- External JavaScript -->
+    <script src="gradeextends.js"></script>
+
+</body>
+</html>
