@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <link rel="stylesheet" href="labExerA.css">
+    <script src="labExerA.js" defer></script>
+</head>
+
+<body>
+
+<!-- Error corrections:
+1. Banner position changed from static to relative.
+2. Background changed to transparent rgba.
+3. slides class corrected to slide.
+4. Slide index corrected to slideIndex - 1.
+5. setTimeout corrected.
+6. Join changed to join.
+7. Missing dot added to collapsible selector.
+8. Assignment operator changed to comparison.
+9. Progress width uses percentage.
+10. Progress limited to 100%.
+-->
+
+<!-- Side Navigation -->
+<nav class="side-nav">
+    <a href="#home">Home</a>
+    <a href="#slideshow">Activities</a>
+    <a href="#progress">Registration</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+<main class="page">
+
+    <!-- Banner -->
+    <header class="banner" id="home">
+
+        <img src="banner.png"
+             alt="Volunteer event">
+
+        <h1 class="banner-text">
+            EcoKampus Volunteer Day
+        </h1>
+
+    </header>
+
+    <!-- Slideshow -->
+    <section id="slideshow" class="section">
+
+        <h2>Our Activities</h2>
+
+        <div class="slideshow">
+
+            <div class="slide">
+                <img src="photo1.png"
+                     alt="Clean up">
+                <p>Community Clean-up</p>
+            </div>
+
+            <div class="slide">
+                <img src="photo2.png"
+                     alt="Tree planting">
+                <p>Tree Planting</p>
+            </div>
+
+            <div class="slide">
+                <img src="photo3.png"
+                     alt="Recycling">
+                <p>Recycling Campaign</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Progress Bar -->
+    <section id="progress" class="section">
+
+        <h2>Volunteer Registration Progress</h2>
+
+        <div class="progress-container"
+             role="progressbar"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0">
+
+            <div class="progress-bar" id="bar"></div>
+
+        </div>
+
+        <p id="progressText">0% registered</p>
+
+        <p id="fullMessage"></p>
+
+        <button id="join" type="button">
+            Join as Volunteer
+        </button>
+
+        <button id="reset" type="button">
+            Reset
+        </button>
+
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <button class="collapsible" type="button">
+            Who can join?
+        </button>
+
+        <div class="content">
+            <p>All UMT students are welcome.</p>
+        </div>
+
+        <button class="collapsible" type="button">
+            What should I bring?
+        </button>
+
+        <div class="content">
+            <p>Please bring a reusable water bottle and comfortable clothing.</p>
+        </div>
+
+        <button class="collapsible" type="button">
+            Will equipment be provided?
+        </button>
+
+        <div class="content">
+            <p>Basic volunteer equipment will be provided.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>EcoKampus Volunteer Day</p>
+    </footer>
+
+</main>
+
+</body>
+</html>
