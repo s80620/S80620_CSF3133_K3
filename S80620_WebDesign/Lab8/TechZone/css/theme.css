@@ -1,0 +1,359 @@
+/* =========================================
+   TECHZONE GADGET STORE - CUSTOM CSS
+   ========================================= */
+
+
+/* 1. Bootstrap Theme Customization */
+:root {
+    --bs-primary: #6D28D9;
+    --bs-primary-rgb: 109, 40, 217;
+    --bs-body-font-family: 'Nunito', sans-serif;
+    --bs-body-color: #26233A;
+
+    --brand-purple: #6D28D9;
+    --brand-dark: #26104B;
+    --brand-light: #F4F0FF;
+    --brand-yellow: #FFC629;
+}
+
+
+/* 2. General Page Styling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--bs-body-color);
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+/* 3. Navigation Bar */
+.navbar {
+    background-color: var(--brand-purple);
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+    color: white;
+}
+
+.brand-icon {
+    color: var(--brand-yellow);
+    margin-right: 5px;
+}
+
+.navbar .nav-link {
+    color: white;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--brand-yellow);
+}
+
+.navbar .nav-link.active {
+    color: var(--brand-yellow);
+    border-bottom: 2px solid var(--brand-yellow);
+}
+
+
+/* 4. Bootstrap Primary Button Customization */
+.btn-primary {
+    background-color: var(--brand-purple);
+    border-color: var(--brand-purple);
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-dark);
+    border-color: var(--brand-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* 5. Header / Hero Section */
+.hero-section {
+    min-height: 380px;
+    padding: 65px 0;
+    color: white;
+
+    background-image: linear-gradient(
+        120deg,
+        rgba(38, 16, 75, 0.97),
+        rgba(109, 40, 217, 0.88)
+    );
+
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+}
+
+.hero-section p {
+    max-width: 520px;
+}
+
+
+/* 6. CSS Laptop Illustration */
+.hero-device {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    height: 250px;
+    margin: auto;
+    background-color: #21143F;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.laptop-screen {
+    width: 70%;
+    height: 135px;
+    background-color: #A78BFA;
+    border: 9px solid #5B21B6;
+    border-radius: 7px;
+    position: relative;
+    z-index: 2;
+}
+
+.laptop-camera {
+    width: 5px;
+    height: 5px;
+    background-color: #D8B4FE;
+    border-radius: 50%;
+    position: absolute;
+    top: -8px;
+    left: 50%;
+}
+
+.laptop-keyboard {
+    width: 88%;
+    height: 12px;
+    background-color: white;
+    border-radius: 0 0 8px 8px;
+    margin-top: 7px;
+}
+
+.hero-light {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-color: var(--brand-yellow);
+    border-radius: 50%;
+    top: 35px;
+    right: 35px;
+}
+
+
+/* 7. Section Title */
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--brand-dark);
+    display: inline-block;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--brand-yellow);
+    margin-top: 8px;
+}
+
+
+/* 8. Product Cards */
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(38, 16, 75, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(38, 16, 75, 0.18);
+}
+
+.product-card .card-body {
+    padding: 20px;
+}
+
+.product-card .card-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--brand-dark);
+}
+
+.product-card .card-text {
+    color: #6B6878;
+}
+
+.product-price {
+    color: var(--brand-purple);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.product-card .card-footer {
+    background-color: white;
+    border-top: none;
+    padding: 0 20px 20px;
+}
+
+
+/* 9. Product Picture Areas */
+.product-visual {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.product-visual span {
+    font-size: 5rem;
+    filter: drop-shadow(0 8px 5px rgba(0, 0, 0, 0.15));
+}
+
+.mouse-visual {
+    background-image: linear-gradient(
+        135deg,
+        #C4B5FD,
+        #8B5CF6,
+        #6D28D9
+    );
+}
+
+.hub-visual {
+    background-image: linear-gradient(
+        135deg,
+        #FCD34D,
+        #C084FC,
+        #7E22CE
+    );
+}
+
+.stand-visual {
+    background-image: linear-gradient(
+        135deg,
+        #A5B4FC,
+        #6366F1,
+        #312E81
+    );
+}
+
+
+/* 10. Contact Section */
+.contact-section {
+    background-color: var(--brand-light);
+}
+
+.contact-section .form-control {
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.contact-section .form-control:focus {
+    border-color: var(--brand-purple);
+    box-shadow: 0 0 0 0.2rem rgba(109, 40, 217, 0.15);
+}
+
+
+/* 11. Shopping Cart Modal */
+.modal-title {
+    font-family: 'Poppins', sans-serif;
+    color: var(--brand-dark);
+}
+
+.cart-item {
+    border-bottom: 1px solid #E5E1EF;
+    padding: 12px 0;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+
+/* 12. Footer */
+.site-footer {
+    background-color: var(--brand-dark);
+    color: white;
+}
+
+.site-footer h5 {
+    color: var(--brand-yellow);
+    font-weight: 700;
+}
+
+.site-footer p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* 13. Responsive Design */
+@media (max-width: 768px) {
+
+    .hero-section {
+        text-align: center;
+        padding: 45px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-device {
+        max-width: 300px;
+        height: 210px;
+    }
+
+    .laptop-screen {
+        height: 110px;
+    }
+
+    .product-visual {
+        height: 160px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+    }
+
+}
